@@ -28,7 +28,7 @@ Estos endpoints utilizan un **service (`UserService`)**, que a su vez obtiene lo
 ### 1. **Controller**
 
 * **Clase**: `java.com.mobydigital.preacademy.junit_mockito.controller.UserController`
-* **Test**: `java.com.mobydigital.preacademy.junit_mockito.controller.UserControllerTest`
+* **Test**: `test.controller.junit_mockito.preacademy.mobydigital.com.java.UserControllerTest`
 * **Tarea**:
 
     * Completar el test `getUserById_ShouldReturnOkAndUser()`.
@@ -40,7 +40,7 @@ Estos endpoints utilizan un **service (`UserService`)**, que a su vez obtiene lo
 ### 2. **Service**
 
 * **Clase**: `java.com.mobydigital.preacademy.junit_mockito.service.UserService`
-* **Test**: `java.com.mobydigital.preacademy.junit_mockito.service.UserServiceTest`
+* **Test**: `test.service.junit_mockito.preacademy.mobydigital.com.java.UserServiceTest`
 * **Tarea**:
 
     * Implementar tests unitarios para los métodos del service (`getAllUsers`, `getUserById`, `getPostsByUser`).
@@ -82,3 +82,11 @@ junit-mockito/target/site/jacoco/index.html
 * Todos los tests deben **aislar dependencias externas** usando Mockito (`@MockitoBean` en controllers, mocks de repositories en services).
 * El proyecto ya tiene una estructura base para que completes los tests y observes cómo funcionan los endpoints simulando requests.
 * Se recomienda **ejecutar `mvn clean verify` frecuentemente** para ir verificando el coverage mientras desarrollas.
+
+## Para levantar la app
+
+En caso de querer probar los endpoints por postman, la app se levanta con el siguiente comando:
+
+```
+mvn spring-boot:run 
+```

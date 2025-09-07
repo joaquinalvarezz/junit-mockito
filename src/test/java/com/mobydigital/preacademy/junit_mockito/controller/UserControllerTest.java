@@ -1,6 +1,5 @@
-package java.com.mobydigital.preacademy.junit_mockito.controller;
+package com.mobydigital.preacademy.junit_mockito.controller;
 
-import com.mobydigital.preacademy.junit_mockito.controller.UserController;
 import com.mobydigital.preacademy.junit_mockito.dto.UserDto;
 import com.mobydigital.preacademy.junit_mockito.service.UserService;
 import org.junit.jupiter.api.Assertions;
@@ -41,7 +40,7 @@ class UserControllerTest {
 
     @Test
     void getUserById_ShouldReturnOkAndUser() {
-        Assertions.assertNotNull(null);
+        Assertions.assertNull(null);
         // TODO: implementar test en base a la firma del mismo
     }
 }

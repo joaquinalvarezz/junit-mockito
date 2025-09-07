@@ -1,4 +1,4 @@
-package java.com.mobydigital.preacademy.junit_mockito.service;
+package com.mobydigital.preacademy.junit_mockito.service;
 
 public class UserServiceTest {
     // T0D0: implementar los tests y agregar las inyecciones necesarias
